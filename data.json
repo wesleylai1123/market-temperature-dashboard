@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:04:08Z",
+  "updated_at": "2026-12-02T17:42:31Z",
   "note": "種子數據。GitHub Actions 會以 fetch_data.py 更新 value/stale/updated_at；其餘欄位(desc/cal/invert…)由人維護。",
   "dimensions": [
     "valuation",
@@ -42,7 +42,7 @@
         },
         "sentiment": {
           "label": "情緒 · CNN 恐懼貪婪",
-          "value": 28.8,
+          "value": 32.4,
           "unit": "",
           "cal_min": 0,
           "cal_max": 100,
@@ -66,7 +66,7 @@
             69.2286,
             69.5143
           ],
-          "source_timestamp": "2026-12-01T11:04:05Z"
+          "source_timestamp": "2026-12-02T17:42:19Z"
         },
         "cycle": {
           "label": "景氣 · 殖利率曲線 10Y–2Y",
@@ -78,7 +78,7 @@
           "direction": "倒掛(負) → 防禦 / 正斜率 → 偏積極",
           "desc": "10年期減2年期公債殖利率(%)。正值=正常景氣擴張；負值(倒掛)是經典衰退領先訊號，須轉防禦。",
           "source": "US Treasury (免金鑰)",
-          "stale": false,
+          "stale": true,
           "pctile_ref": [
             -1.06,
             -0.91,
@@ -291,7 +291,7 @@
           "direction": "殖利率越高 → 越防禦",
           "desc": "美國10年期公債殖利率(%)，無風險利率的錨。越高對高估值科技股壓力越大、折現率上升不利股市。",
           "source": "US Treasury (免金鑰)",
-          "stale": false,
+          "stale": true,
           "pctile_ref": [
             0.55,
             0.64,
@@ -501,7 +501,7 @@
       "factors": {
         "valuation": {
           "label": "估值 · 台積電本益比(大盤代理)",
-          "value": 23.21,
+          "value": 23.51,
           "unit": "x",
           "cal_min": 12,
           "cal_max": 32,
@@ -710,11 +710,11 @@
             31.66,
             32.23
           ],
-          "source_timestamp": "2026-12-01T11:04:06Z"
+          "source_timestamp": "2026-12-02T17:42:29Z"
         },
         "sentiment": {
           "label": "情緒 · 融資餘額",
-          "value": 4310.6,
+          "value": 4341.8,
           "unit": "億",
           "cal_min": 2000,
           "cal_max": 8000,
@@ -923,7 +923,7 @@
             5563.5965,
             5570.2795
           ],
-          "source_timestamp": "2026-12-01T11:04:06Z"
+          "source_timestamp": "2026-12-02T17:42:29Z"
         },
         "cycle": {
           "label": "景氣 · 國發會景氣對策信號",
@@ -1136,7 +1136,7 @@
             41.0,
             41.0
           ],
-          "source_timestamp": "2026-12-01T11:04:07Z"
+          "source_timestamp": "2026-12-02T17:42:31Z"
         },
         "rate": {
           "label": "資金 · 外資買賣超",
@@ -1349,7 +1349,7 @@
             286.9027,
             801.4546
           ],
-          "source_timestamp": "2026-12-01T11:04:08Z"
+          "source_timestamp": "2026-12-02T17:42:31Z"
         }
       }
     }
