@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:43:37Z",
+  "updated_at": "2026-12-06T03:22:37Z",
   "note": "種子數據。GitHub Actions 會以 fetch_data.py 更新 value/stale/updated_at；其餘欄位(desc/cal/invert…)由人維護。",
   "dimensions": [
     "valuation",
@@ -66,7 +66,7 @@
             69.2286,
             69.5143
           ],
-          "source_timestamp": "2026-12-05T03:43:33Z"
+          "source_timestamp": "2026-12-06T03:22:33Z"
         },
         "cycle": {
           "label": "景氣 · 殖利率曲線 10Y–2Y",
@@ -279,7 +279,7 @@
             2.82,
             2.84
           ],
-          "source_timestamp": "2026-12-05T03:43:34Z"
+          "source_timestamp": "2026-12-06T03:22:33Z"
         },
         "rate": {
           "label": "利率 · 10年期殖利率",
@@ -492,7 +492,7 @@
             4.69,
             4.88
           ],
-          "source_timestamp": "2026-12-05T03:43:34Z"
+          "source_timestamp": "2026-12-06T03:22:33Z"
         }
       }
     },
@@ -710,7 +710,7 @@
             31.66,
             32.23
           ],
-          "source_timestamp": "2026-12-05T03:43:34Z"
+          "source_timestamp": "2026-12-06T03:22:34Z"
         },
         "sentiment": {
           "label": "情緒 · 融資餘額",
@@ -923,7 +923,7 @@
             5563.5965,
             5570.2795
           ],
-          "source_timestamp": "2026-12-05T03:43:35Z"
+          "source_timestamp": "2026-12-06T03:22:34Z"
         },
         "cycle": {
           "label": "景氣 · 國發會景氣對策信號",
@@ -1136,7 +1136,7 @@
             41.0,
             41.0
           ],
-          "source_timestamp": "2026-12-05T03:43:36Z"
+          "source_timestamp": "2026-12-06T03:22:36Z"
         },
         "rate": {
           "label": "資金 · 外資買賣超",
