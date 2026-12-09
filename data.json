@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:48:47Z",
+  "updated_at": "2026-12-09T06:56:26Z",
   "note": "種子數據。GitHub Actions 會以 fetch_data.py 更新 value/stale/updated_at；其餘欄位(desc/cal/invert…)由人維護。",
   "dimensions": [
     "valuation",
@@ -42,7 +42,7 @@
         },
         "sentiment": {
           "label": "情緒 · CNN 恐懼貪婪",
-          "value": 32.0,
+          "value": 30.6,
           "unit": "",
           "cal_min": 0,
           "cal_max": 100,
@@ -66,11 +66,11 @@
             69.2286,
             69.5143
           ],
-          "source_timestamp": "2026-12-08T07:48:43Z"
+          "source_timestamp": "2026-12-09T06:56:23Z"
         },
         "cycle": {
           "label": "景氣 · 殖利率曲線 10Y–2Y",
-          "value": 0.22,
+          "value": 0.18,
           "unit": "%",
           "cal_min": -1.0,
           "cal_max": 2.5,
@@ -279,7 +279,7 @@
             2.82,
             2.84
           ],
-          "source_timestamp": "2026-12-08T07:48:43Z"
+          "source_timestamp": "2026-12-09T06:56:23Z"
         },
         "rate": {
           "label": "利率 · 10年期殖利率",
@@ -492,7 +492,7 @@
             4.69,
             4.88
           ],
-          "source_timestamp": "2026-12-08T07:48:43Z"
+          "source_timestamp": "2026-12-09T06:56:23Z"
         }
       }
     },
@@ -501,7 +501,7 @@
       "factors": {
         "valuation": {
           "label": "估值 · 台積電本益比(大盤代理)",
-          "value": 21.78,
+          "value": 21.68,
           "unit": "x",
           "cal_min": 12,
           "cal_max": 32,
@@ -710,11 +710,11 @@
             31.66,
             32.23
           ],
-          "source_timestamp": "2026-12-08T07:48:44Z"
+          "source_timestamp": "2026-12-09T06:56:24Z"
         },
         "sentiment": {
           "label": "情緒 · 融資餘額",
-          "value": 4276.4,
+          "value": 4290.9,
           "unit": "億",
           "cal_min": 2000,
           "cal_max": 8000,
@@ -923,7 +923,7 @@
             5563.5965,
             5570.2795
           ],
-          "source_timestamp": "2026-12-08T07:48:44Z"
+          "source_timestamp": "2026-12-09T06:56:24Z"
         },
         "cycle": {
           "label": "景氣 · 國發會景氣對策信號",
@@ -1136,7 +1136,7 @@
             41.0,
             41.0
           ],
-          "source_timestamp": "2026-12-08T07:48:46Z"
+          "source_timestamp": "2026-12-09T06:56:25Z"
         },
         "rate": {
           "label": "資金 · 外資買賣超",
@@ -1148,7 +1148,7 @@
           "direction": "外資買超 → 偏積極 / 賣超 → 防禦",
           "desc": "外資當日買賣超金額(億元)。買超=資金流入偏積極、賣超=流出轉防禦。目前為單日 proxy，非交易日無資料會沿用舊值。",
           "source": "TWSE (單日 proxy)",
-          "stale": false,
+          "stale": true,
           "pctile_ref": [
             -944.1738,
             -807.4551,
